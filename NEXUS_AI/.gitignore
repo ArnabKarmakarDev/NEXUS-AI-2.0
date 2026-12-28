@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+*.log
+.vscode/
+memory.json
+*.db
+*.sqlite
+*.sqlite3
+config.local.json
